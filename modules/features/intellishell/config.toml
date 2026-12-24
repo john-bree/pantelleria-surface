@@ -1,0 +1,12 @@
+check_updates = false
+inline = true
+
+[gist]
+id = "4c83e47d1df90765651d45f73e87132d"
+token = ""
+
+[tui]
+keyboard_enhancement = true
+
+[search]
+mode = "auto"
